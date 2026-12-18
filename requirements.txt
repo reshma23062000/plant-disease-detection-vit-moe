@@ -1,0 +1,9 @@
+numpy
+pandas
+transformers
+scikit-learn
+matplotlib
+tqdm
+Pillow
+seaborn
+scipy
